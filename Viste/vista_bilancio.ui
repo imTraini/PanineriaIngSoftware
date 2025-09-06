@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VistaBilancio</class>
+ <widget class="QMainWindow" name="VistaBilancio">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>1000</width><height>700</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Vista Bilancio</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+QMainWindow {
+    background-color: #1e1e1e;
+    font-family: "Segoe UI", sans-serif;
+}
+
+QPushButton {
+    background-color: transparent;
+    border: 2px solid #165d8c;
+    border-radius: 10px;
+    padding: 6px 14px;
+    font-size: 14px;
+    color: #e0e0e0;
+    min-width: 150px;
+    min-height: 32px;
+}
+
+QPushButton:hover {
+    background-color: #1d72aa;
+    color: #ffffff;
+}
+
+QPushButton:pressed {
+    background-color: #12486b;
+}
+
+QLabel {
+    color: #e0e0e0;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QDateEdit {
+    background-color: #2a2a2a;
+    border: 1px solid #165d8c;
+    border-radius: 6px;
+    padding: 8px;
+    font-size: 14px;
+    color: #e0e0e0;
+}
+   </string>
+  </property>
+
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout" stretch="0,0,0,0,0,0">
+
+    <!-- BOTTONCIO BILANCIO GLOBALE -->
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayoutGlobal">
+      <item>
+       <spacer name="spacerLeftGlobal">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint">
+         <size><width>40</width><height>20</height></size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnGlobal">
+        <property name="text">
+         <string>Visualizza Bilancio Globale</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="spacerRightGlobal">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint">
+         <size><width>40</width><height>20</height></size>
+        </property>
+       </spacer>
+      </item>
+     </layout>
+    </item>
+
+    <!-- LABEL GLOBALE -->
+    <item>
+     <widget class="QLabel" name="lblGlobal">
+      <property name="text">
+       <string>Bilancio Globale</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+
+    <!-- SELEZIONE DATE -->
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayoutDates">
+      <item>
+       <widget class="QLabel" name="labelStart">
+        <property name="text">
+         <string>Data Inizio:</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QDateEdit" name="start_date_edit">
+        <property name="calendarPopup">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="labelEnd">
+        <property name="text">
+         <string>Data Fine:</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QDateEdit" name="end_date_edit">
+        <property name="calendarPopup">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+    <!-- BOTTONCIO CALCOLA INTERVALLO -->
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayoutCalc">
+      <item>
+       <spacer name="spacerLeftCalc">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint">
+         <size><width>40</width><height>20</height></size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnCalcolaIntervallo">
+        <property name="text">
+         <string>Calcola Bilancio per Intervallo</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="spacerRightCalc">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint">
+         <size><width>40</width><height>20</height></size>
+        </property>
+       </spacer>
+      </item>
+     </layout>
+    </item>
+
+    <!-- LABEL INTERVALLO -->
+    <item>
+     <widget class="QLabel" name="lblIntervallo">
+      <property name="text">
+       <string>Bilancio Intervallo</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+
+    <!-- PULSANTONE INDIETRO -->
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayoutBack">
+      <item>
+       <spacer name="spacerBackHorizontal">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint">
+         <size><width>40</width><height>20</height></size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnBack">
+        <property name="text">
+         <string>Indietro</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+   </layout>
+  </widget>
+
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

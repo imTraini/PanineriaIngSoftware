@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VistaDipendenti</class>
+ <widget class="QMainWindow" name="VistaDipendenti">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>1000</width><height>700</height></rect></property>
+  <property name="windowTitle"><string>Gestione Dipendenti</string></property>
+  <property name="styleSheet">
+   <string notr="true">
+QMainWindow {
+    background-color: #1e1e1e;
+    font-family: "Segoe UI", sans-serif;
+}
+
+QPushButton {
+    background-color: transparent;
+    border: 2px solid #165d8c;
+    border-radius: 10px;
+    padding: 8px 16px;
+    font-size: 14px;
+    color: #e0e0e0;
+}
+
+QPushButton:hover {
+    background-color: #1d72aa;
+    color: #ffffff;
+}
+
+QPushButton:pressed {
+    background-color: #12486b;
+}
+
+QLineEdit {
+    background-color: #2a2a2a;
+    border: 1px solid #165d8c;
+    border-radius: 6px;
+    padding: 8px;
+    font-size: 14px;
+    color: #e0e0e0;
+}
+
+QTableWidget {
+    background-color: #2a2a2a;
+    border: 1px solid #165d8c;
+    gridline-color: #3a3a3a;
+    alternate-background-color: #242424;
+    font-size: 14px;
+    color: #e0e0e0;
+}
+
+QHeaderView::section {
+    background-color: #333333;
+    color: white;
+    padding: 8px;
+    border: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+   </string>
+  </property>
+
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+
+    <item>
+     <widget class="QTableWidget" name="tabellaDipendenti">
+      <property name="alternatingRowColors"><bool>true</bool></property>
+      <property name="columnCount"><number>5</number></property>
+      <property name="rowCount"><number>0</number></property>
+      <column><property name="text"><string>ID</string></property></column>
+      <column><property name="text"><string>Nome</string></property></column>
+      <column><property name="text"><string>Contatti</string></property></column>
+      <column><property name="text"><string>Ore Svolte</string></property></column>
+      <column><property name="text"><string>Ruolo</string></property></column>
+     </widget>
+    </item>
+
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout_buttons">
+      <item>
+       <widget class="QPushButton" name="btnAggiungi">
+        <property name="text"><string>Aggiungi Dipendente</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnModifica">
+        <property name="text"><string>Modifica Dipendente</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnElimina">
+        <property name="text"><string>Elimina Dipendente</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnAggiungiBusta">
+        <property name="text"><string>Aggiungi Busta Paga</string></property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+   </layout>
+  </widget>
+
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

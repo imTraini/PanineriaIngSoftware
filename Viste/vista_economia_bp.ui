@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VistaTutteBustePaga</class>
+ <widget class="QMainWindow" name="VistaTutteBustePaga">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>1000</width><height>700</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Visualizza Tutte le Buste Paga</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+QMainWindow {
+    background-color: #1e1e1e;
+    font-family: "Segoe UI", sans-serif;
+}
+
+QPushButton {
+    background-color: transparent;
+    border: 2px solid #165d8c;
+    border-radius: 10px;
+    padding: 4px 12px;
+    font-size: 14px;
+    color: #e0e0e0;
+    min-width: 100px;
+    min-height: 28px;
+}
+
+QPushButton:hover {
+    background-color: #1d72aa;
+    color: #ffffff;
+}
+
+QPushButton:pressed {
+    background-color: #12486b;
+}
+
+QTableWidget {
+    background-color: #2a2a2a;
+    border: 1px solid #165d8c;
+    gridline-color: #3a3a3a;
+    alternate-background-color: #242424;
+    font-size: 14px;
+    color: #e0e0e0;
+    selection-background-color: #808080;  /* Colore selezione grigio */
+    selection-color: #ffffff; /* Colore testo selezionato */
+}
+
+QHeaderView::section {
+    background-color: #333333;
+    color: white;
+    padding: 6px;
+    border: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+QTableView QHeaderView {
+    qproperty-defaultSectionSize: 36;
+}
+
+QTableWidget::item {
+    min-width: 120px;
+}
+   </string>
+  </property>
+
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+
+    <!-- TABELLONE BUSTE PAGA -->
+    <item>
+     <widget class="QTableWidget" name="table">
+      <property name="alternatingRowColors">
+       <bool>true</bool>
+      </property>
+      <property name="columnCount">
+       <number>4</number>
+      </property>
+      <property name="rowCount">
+       <number>0</number>
+      </property>
+      <property name="horizontalHeaderLabels">
+       <stringlist>
+        <string>ID</string>
+        <string>Dipendente</string>
+        <string>Mensilità</string>
+        <string>Stipendio</string>
+       </stringlist>
+      </property>
+      <property name="selectionMode">
+       <enum>QAbstractItemView::SingleSelection</enum> <!-- Selezione singola -->
+      </property>
+      <property name="selectionBehavior">
+       <enum>QAbstractItemView::SelectRows</enum> <!-- Selezione per riga -->
+      </property>
+      <property name="sizePolicy">
+       <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+        <horstretch>1</horstretch><verstretch>1</verstretch>
+       </sizepolicy>
+      </property>
+     </widget>
+    </item>
+
+    <!-- BOTTONI IN BASSO -->
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout_buttons">
+      <property name="spacing">
+       <number>8</number>
+      </property>
+      <item>
+       <spacer name="horizontalSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint">
+         <size><width>40</width><height>20</height></size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnBack">
+        <property name="text">
+         <string>Indietro</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+   </layout>
+  </widget>
+
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

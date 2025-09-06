@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VistaAggiungiCostoFisso</class>
+ <widget class="QDialog" name="VistaAggiungiCostoFisso">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>360</width><height>300</height></rect>
+  </property>
+  <property name="windowTitle"><string>Aggiungi Costo Fisso</string></property>
+  <property name="styleSheet">
+   <string notr="true">
+QDialog {
+    background-color: #1e1e1e;
+    font-family: "Segoe UI", sans-serif;
+}
+
+QLabel {
+    color: #e0e0e0;
+    font-size: 14px;
+}
+
+QLineEdit, QDateEdit {
+    background-color: #2a2a2a;
+    border: 2px solid #165d8c;
+    border-radius: 6px;
+    padding: 8px;
+    min-height: 32px;
+    font-size: 14px;
+    color: #e0e0e0;
+}
+
+QPushButton {
+    background-color: transparent;
+    border: 2px solid #165d8c;
+    border-radius: 10px;
+    padding: 8px 16px;
+    font-size: 14px;
+    color: #e0e0e0;
+}
+
+QPushButton:hover {
+    background-color: #1d72aa;
+    color: #ffffff;
+}
+
+QPushButton:pressed {
+    background-color: #12486b;
+}
+
+QDialogButtonBox {
+    background-color: #1e1e1e;
+}
+   </string>
+  </property>
+  <layout class="QFormLayout" name="formLayout">
+   <item row="0" column="0">
+    <widget class="QLabel" name="labelNome"><property name="text"><string>Nome:</string></property></widget>
+   </item>
+   <item row="0" column="1">
+    <widget class="QLineEdit" name="nomeInput">
+     <property name="maximumWidth"><number>280</number></property>
+    </widget>
+   </item>
+   <item row="1" column="0">
+    <widget class="QLabel" name="labelImporto"><property name="text"><string>Importo (€):</string></property></widget>
+   </item>
+   <item row="1" column="1">
+    <widget class="QLineEdit" name="importoInput">
+     <property name="maximumWidth"><number>280</number></property>
+    </widget>
+   </item>
+   <item row="2" column="0">
+    <widget class="QLabel" name="labelDescrizione"><property name="text"><string>Descrizione:</string></property></widget>
+   </item>
+   <item row="2" column="1">
+    <widget class="QLineEdit" name="descrizioneInput">
+     <property name="maximumWidth"><number>280</number></property>
+    </widget>
+   </item>
+   <item row="3" column="0">
+    <widget class="QLabel" name="labelData"><property name="text"><string>Data:</string></property></widget>
+   </item>
+   <item row="3" column="1">
+    <widget class="QDateEdit" name="dataInput">
+     <property name="calendarPopup"><bool>true</bool></property>
+     <property name="maximumWidth"><number>280</number></property>
+    </widget>
+   </item>
+   <item row="4" column="0" colspan="2">
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="standardButtons"><set>QDialogButtonBox::Ok|QDialogButtonBox::Cancel</set></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

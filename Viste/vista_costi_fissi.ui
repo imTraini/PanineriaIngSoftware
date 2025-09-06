@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VistaCostiFissi</class>
+ <widget class="QMainWindow" name="VistaCostiFissi">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>900</width><height>600</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Gestione Costi Fissi</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+QMainWindow {
+    background-color: #1e1e1e;
+    font-family: "Segoe UI", sans-serif;
+}
+QPushButton {
+    background-color: transparent;
+    border: 2px solid #165d8c;
+    border-radius: 10px;
+    padding: 4px 12px;
+    font-size: 14px;
+    color: #e0e0e0;
+    min-width: 100px;
+    min-height: 28px;
+}
+QPushButton:hover {
+    background-color: #1d72aa;
+    color: #ffffff;
+}
+QPushButton:pressed {
+    background-color: #12486b;
+}
+QTableWidget {
+    background-color: #2a2a2a;
+    border: 1px solid #165d8c;
+    gridline-color: #3a3a3a;
+    alternate-background-color: #242424;
+    font-size: 14px;
+    color: #e0e0e0;
+}
+QHeaderView::section {
+    background-color: #333333;
+    color: white;
+    padding: 8px;
+    border: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+QTableView QHeaderView {
+    qproperty-defaultSectionSize: 36;
+}
+QTableWidget::item {
+    min-width: 120px;
+}
+   </string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+
+    <item>
+     <widget class="QTableWidget" name="tabellaCostiFissi">
+      <property name="alternatingRowColors"><bool>true</bool></property>
+      <property name="columnCount"><number>6</number></property>
+      <property name="rowCount"><number>0</number></property>
+      <attribute name="horizontalHeaderMinimumSectionSize">
+       <number>100</number>
+      </attribute>
+      <attribute name="horizontalHeaderStretchLastSection">
+       <bool>true</bool>
+      </attribute>
+     </widget>
+    </item>
+
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout_buttons">
+      <property name="spacing">
+       <number>8</number>
+      </property>
+      <item>
+       <widget class="QPushButton" name="btnAggiungiCostoFisso">
+        <property name="text">
+         <string>Aggiungi Costo Fisso</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnBack">
+        <property name="text">
+         <string>Indietro</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

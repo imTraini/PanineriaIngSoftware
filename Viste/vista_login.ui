@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VistaLogin</class>
+ <widget class="QWidget" name="VistaLogin">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>400</width><height>220</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Login</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+QWidget {
+    background-color: #1e1e1e;
+    font-family: "Segoe UI", sans-serif;
+}
+
+QLabel {
+    color: #e0e0e0;
+    font-size: 14px;
+}
+
+QLineEdit {
+    background-color: #2a2a2a;
+    border: 1px solid #165d8c;
+    border-radius: 6px;
+    padding: 6px;
+    font-size: 14px;
+    color: #e0e0e0;
+}
+
+QPushButton {
+    background-color: transparent;
+    border: 2px solid #165d8c;
+    border-radius: 10px;
+    padding: 8px 16px;
+    font-size: 14px;
+    color: #e0e0e0;
+}
+
+QPushButton:hover {
+    background-color: #1d72aa;
+    color: white;
+}
+
+QPushButton:pressed {
+    background-color: #12486b;
+}
+   </string>
+  </property>
+
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QLabel" name="label_username">
+     <property name="text">
+      <string>Username</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="lineEdit_username"/>
+   </item>
+   <item>
+    <widget class="QLabel" name="label_password">
+     <property name="text">
+      <string>Password</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="lineEdit_password">
+     <property name="echoMode">
+      <enum>QLineEdit::Password</enum>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="bottone_login">
+     <property name="text">
+      <string>Accedi</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

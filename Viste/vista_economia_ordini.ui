@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VistaOrdiniPagati</class>
+ <widget class="QMainWindow" name="VistaOrdiniPagati">
+  <property name="geometry">
+   <rect>
+    <x>0</x><y>0</y><width>1000</width><height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Riepilogo Ordini Pagati</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+QMainWindow {
+    background-color: #1e1e1e;
+    font-family: "Segoe UI", sans-serif;
+}
+
+QPushButton {
+    background-color: transparent;
+    border: 2px solid #165d8c;
+    border-radius: 10px;
+    padding: 6px 14px;
+    font-size: 14px;
+    color: #e0e0e0;
+    min-width: 120px;
+    min-height: 30px;
+}
+
+QPushButton:hover {
+    background-color: #1d72aa;
+    color: #ffffff;
+}
+
+QPushButton:pressed {
+    background-color: #12486b;
+}
+
+QTableWidget {
+    background-color: #2a2a2a;
+    border: 1px solid #165d8c;
+    gridline-color: #3a3a3a;
+    alternate-background-color: #242424;
+    font-size: 14px;
+    color: #e0e0e0;
+    selection-background-color: #165d8c;
+    selection-color: #ffffff;
+}
+
+QHeaderView::section {
+    background-color: #333333;
+    color: white;
+    padding: 6px;
+    border: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+   </string>
+  </property>
+
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout" stretch="1,0">
+
+    <!-- TABELLONE ORDINI PAGATI -->
+    <item>
+     <widget class="QTableWidget" name="table">
+      <property name="alternatingRowColors">
+       <bool>true</bool>
+      </property>
+      <property name="columnCount">
+       <number>3</number>
+      </property>
+      <property name="rowCount">
+       <number>0</number>
+      </property>
+      <property name="horizontalHeaderLabels">
+       <stringlist>
+        <string>ID</string>
+        <string>Data</string>
+        <string>Importo</string>
+       </stringlist>
+      </property>
+      <property name="sizePolicy">
+       <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+        <horstretch>1</horstretch><verstretch>1</verstretch>
+       </sizepolicy>
+      </property>
+     </widget>
+    </item>
+
+    <!-- BOTTONI IN BASSO -->
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout_buttons">
+      <item>
+       <spacer name="horizontalSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint">
+         <size>
+          <width>40</width><height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnBack">
+        <property name="text">
+         <string>Indietro</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+   </layout>
+  </widget>
+
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

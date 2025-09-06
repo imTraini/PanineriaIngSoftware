@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VistaSceltaEconomia</class>
+ <widget class="QDialog" name="VistaSceltaEconomia">
+  <property name="windowTitle">
+   <string>Gestione Economia</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+QDialog {
+    background-color: #1e1e1e;
+    font-family: "Segoe UI", sans-serif;
+}
+
+QPushButton {
+    background-color: transparent;
+    border: 2px solid #165d8c;
+    border-radius: 10px;
+    padding: 8px 16px;
+    font-size: 14px;
+    color: #e0e0e0;
+    min-width: 120px;
+    min-height: 60px;
+}
+
+QPushButton:hover {
+    background-color: #1d72aa;
+    color: #ffffff;
+}
+
+QPushButton:pressed {
+    background-color: #12486b;
+}
+
+QLabel {
+    color: #e0e0e0;
+}
+   </string>
+  </property>
+
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <property name="leftMargin"><number>10</number></property>
+   <property name="topMargin"><number>10</number></property>
+   <property name="rightMargin"><number>10</number></property>
+   <property name="bottomMargin"><number>10</number></property>
+   <property name="spacing"><number>15</number></property>
+
+   <item>
+    <widget class="QPushButton" name="btnCosti">
+     <property name="text"><string>Riepilogo Costi Fissi</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="btnBuste">
+     <property name="text"><string>Riepilogo Buste Paga</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="btnOrdini">
+     <property name="text"><string>Riepilogo Ordini</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="btnBilancio">
+     <property name="text"><string>Bilancio</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="btnStatistiche">
+     <property name="text"><string>Statistiche</string></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
